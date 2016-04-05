@@ -20,5 +20,6 @@ The example below shows how your configuration should look for JSValidator to wo
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
 
 <!-- Finally include JSValidator JS Files -->
+<link rel="stylesheet" href="https://liveapps.ellissol.com/cdn/JSValidator.styles.css" />
 <script src="https://liveapps.ellissol.com/cdn/JSValidator.min.js"></script>
 ```
