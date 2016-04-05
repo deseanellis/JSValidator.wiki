@@ -1,5 +1,5 @@
 ### Welcome to JSValidator GitHub Wiki.
--_Created by DeSean Ellis_ **(Owner Ellissol Limited)**
+-_Created by DeSean Ellis_ **(Owner, Ellissol Limited)**
 
 ***
 
