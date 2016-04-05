@@ -1,4 +1,4 @@
-### [Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/) > Installation
+### [Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator) > Installation
 
 JSValidator is simple to install and use in your project. You can download the plugin from the JSValidator repository here on GitHub or use the direct link below:
 
