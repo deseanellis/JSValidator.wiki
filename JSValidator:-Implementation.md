@@ -85,11 +85,11 @@ General validation is the most powerful validation method within the main valida
         characters: {
             check: true,
             commonLetters: [0, 20],
-            capitalLetters: [0, 20],
+            capitalLetters: [1, 20],
             numbers: [1, 20],
-            symbols: [0, 20],
+            symbols: [1, 20],
             symbolsAllowed: false,
-            symbolsDisallowed: false,
+            symbolsDisallowed: true,
             symbolsList: [
                "@", "$", "%"
             ],
@@ -106,9 +106,35 @@ General validation is the most powerful validation method within the main valida
   
 In the example above we have defined a list of new properties to the options object we used in our earlier examples. These are explained below:  
   
-* Length - Defines the required length for the content of the input.
-..* [check] - (boolean) Whether or not to perform length validation.
-..* [min] - (integer) The minimum length for the content of the input.
-..* [max] - (integer) The maximum length for the content of the input.
-..* [errorMessage] - (string) The error message you would like returned if validation returns false.
+* Length - Defines the required length for the content of the input. 
+  * **[check]** - _(boolean)_ Whether or not to perform length validation.  
+  * **[min]** - _(integer)_ The minimum length (Greater than 5, therefore must be 6 and over) for the content of the input.  
+  * **[max]** - _(integer)_ The maximum length for the content of the input.  
+  * **[errorMessage]** - _(string)_ The error message you would like returned if validation returns false.  
 * Characters - Defines the character types that are allowed/required within the content of the input.
+  *  **[check]** - _(boolean)_ Whether or not to perform character type validation.  
+  *  **[commonLetters]** - _(array: integer)_ First value is the minimum amount of common letters that are required. Second value is the maximum amount of common letters that are required.  
+  *  **[capitalLetters]** - _(array: integer)_ First value is the minimum amount of capital letters that are required. Second value is the maximum amount of capital letters that are required.  
+  *  **[numbers]** - _(array: integer)_ First value is the minimum amount of digits(integers) that are required. Second value is the maximum amount of digits that are required.  
+  *  **[symbols]** - _(array: integer)_ First value is the minimum amount of symbols that are required. Second value is the maximum amount of symbols that are required.  
+  *  **[symbolsAllowed]** - _(boolean)_ Treat [symbolsList] values as the only symbols that are allowed within the content of the input.  
+  *  **[symbolsDisallowed]** - _(boolean)_ Treat [symbolsList] values as the only symbols that are **NOT** allowed within the content of the input.  
+  *  **[symbolsList]** - _(array: string)_ The list of symbols that are governed by the declared rules in [symbolsAllowed] or [symbolsDisallowed].  
+  *  **[errorMessage]** - _(string)_ The error message you would like returned if validation returns false.  
+*Confirm - Match the content of input with the content of another input.
+  *  **[check]** - _(boolean)_ Whether or not to perform character type validation.  
+  *  **[fieldId]** - _(string)_ The ID of the input field that is to be matched with the main field. IDs must begin with number sign (#).  
+  *  **[errorMessage]** - _(string)_ The error message you would like returned if validation returns false.  
+  
+The above options define the following rule  
+> The input field must be between 6 and 20 characters in length, contain at least 1 capital letter, 1 number and 1 symbol. But the symbol used cannot be one of the following: "@,$,%".  
+  
+The following code defines how to execute a URL validation:
+  
+```javascript
+    <script>
+        validate.general("#password", generalOptions, "Password");
+    </script>
+```
+***
+**Build Single Function to Handle Full Form Validation**
