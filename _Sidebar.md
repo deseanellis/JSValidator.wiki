@@ -1,6 +1,6 @@
-Navigation
+**Navigation**
 ***
-[Installation](#)  
+[Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation)  
 
 [Configuration](#)  
 
