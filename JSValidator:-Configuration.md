@@ -1,4 +1,4 @@
-### [Getting Started with JSValidator](#) > [Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation) > Configuration
+### [Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator) > [Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation) > Configuration
 
 JSValidator can validate various types of information stored in HTML input elements. JSValidator is built on one main object titled "validate". From this validate object, different validation methods can be called. Below are a list of the validation methods available in the main validate object.  
   
