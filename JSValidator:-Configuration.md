@@ -10,4 +10,15 @@ JSValidator can validate various types of information stored in HTML input eleme
   
 All validation methods return the integer **1** when the validation has failed. All validation methods require three parameters. E.g.  
 
-* validate.required(**id**, **object**,**placeholder**);
+* validate.required(**id**, **options**, **placeholder**);  
+  
+  
+  
+
+## Method Definition
+**Parameters Explained**  
+_[data_type]_  
+
+* id **[string]** - the HTML ID of the element to be validated. The ID must include the number sign(#). e.g. #username
+* options **[object]** - an JavaScript object with properties and arrays of properties that are used to define the validation options for elements to be validated.
+* placeholder **[string]** - a user-friendly name to be used in error/success messages are validation has been performed.
