@@ -3,4 +3,4 @@ A web developer and technology enthusiasts he continously keeps trying to better
   
 JSValidator Wiki Page serves as guide on the working of the JSValidator plugin for Twitter Bootstrap 3. Developed by DeSean Ellis, Owner and Managing Director of ELLISSOL Limited. Please feel free to comment and contribute.  
 
-[Get Started](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator)
+[Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator)
