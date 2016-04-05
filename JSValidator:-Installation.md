@@ -4,14 +4,15 @@ JSValidator is simple to install and use in your project. You can download the p
 
 [JSValidator Minified](https://github.com/deseanellis/JSValidator)
 
-Since JSValidator is dependent on Bootstrap 3 you will have to include the library. You can either download the JS and CSS files required for Bootstrap from the Bootstrap website or use the CDN.
+Since JSValidator is dependent on jQuery and Bootstrap 3 you will have to include the library. You can either download the JS and CSS files required for Bootstrap from the Bootstrap website or use the CDN.
 
+[jQuery Website](https://code.jquery.com/)  
 [Bootstrap 3 Website](http://getbootstrap.com/getting-started/)
 
 The example below shows how your configuration should look for JSValidator to work. For simplicity you can just copy and paste the code below in the **[HEAD]** section of your HTML document.
 
 ```html
-<!-- JQuery needs to be included first -->
+<!-- jQuery needs to be included first -->
 <script src="https://code.jquery.com/jquery-1.12.2.min.js"></script>
 
 <!-- Then includes bootstrap css and js files -->
