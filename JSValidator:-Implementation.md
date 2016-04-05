@@ -70,6 +70,39 @@ General validation is the most powerful validation method within the main valida
 
 ```javascript
     <script>
-        var generalOptions = {};
+    /*****************************************
+    Validation Options for Password Validation
+    ******************************************/
+    var generalOptions = {
+        errorMessage: "Your [placeholder] is not valid.",
+        successMessage: "",
+        length: {
+            check: true,
+            min: 5,
+            max: 20,
+            errorMessage: "Your [placeholder] must be between 6 and 20 characters"
+        },
+        characters: {
+            check: true,
+            commonLetters: [0, 20],
+            capitalLetters: [0, 20],
+            numbers: [1, 20],
+            symbols: [0, 20],
+            symbolsAllowed: false,
+            symbolsDisallowed: false,
+            symbolsList: [
+               "@", "$", "%"
+            ],
+            errorMessage: "Your [placeholder] must contain at least one digit."
+        },
+        confirm: {
+            check: false,
+            fieldId: "#confirm-password",
+            errorMessage: "Your confirmed password does not match."
+        };
     </script>
-```
+```  
+**Options Explained**  
+  
+In the example above we have defined a list of new properties to the options object we used in our earlier examples. These are explained below:  
+  
