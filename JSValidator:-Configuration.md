@@ -28,11 +28,13 @@ _[data_type]_
   
 Error messages are displayed in a **[DIV]** with an ID of "frm-err". So create this DIV in a location where you want your error messages to be displayed. See code example below (the JS hideMsg function, closes the message when the user clicks on it).
 
+```javascript
     <script>
     function hideMsg(id) {
         $(id).attr("style", "display:none");
     }
     </script>
+```
 
 `<div id="frm-err" style="text-align:center;" onclick="hideMsg(this)"></div>`  
 ***
@@ -40,4 +42,6 @@ Error messages are displayed in a **[DIV]** with an ID of "frm-err". So create t
   
 The following code illustrates the required method of the main validate object:
 
-`validate.required("#username", userOptions, "Username");`
+```javascript
+validate.required("#username", userOptions, "Username");
+```
