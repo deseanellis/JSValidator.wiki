@@ -28,6 +28,32 @@ For e-mail validation, the email method only requires the properties **errorMess
   
 ```javascript
     <script>
-        validate.required("#email", options, "E-Mail");
+        validate.email("#email", options, "E-Mail");
     </script>
 ```
+***
+**Date**  
+  
+For date validation, the date method requires the same properties as [required] and [email] with the addition of **dateFormat**. The Date Format specifies the format of the date in the input field. As of version 1.3 only mm/dd/yyyy is supported. The Date validation does not support hours, minutes and or seconds.
+
+```javascript
+    <script>
+    var dateOptions = {
+      errorMessage: "Enter your [placeholder].",
+      successMessage: "You have entered your [placeholder].",
+      dateFormat: "mm/dd/yyyy"
+    };
+    </script>
+```
+
+The following code defines how to execute a date validation:
+  
+```javascript
+    <script>
+        validate.date("#startdate", dateOptions, "Start Date");
+    </script>
+```
+***
+**URL**  
+  
+For URL (Universal Resource Locators), commonly referred to as web links.
