@@ -2,6 +2,6 @@ DeSean Ellis is an IT professional with over seven (7) years experience in the f
   
 A web developer and technology enthusiasts he continously keeps trying to better his knowledge.
   
-JSValidator Wiki Page serves as guide on the working of the JSValidator plugin for Twitter Bootstrap 3. Developed by DeSean Ellis, Owner and Managing Director of ELLISSOL Limited. Please feel free to comment and contribute.  
+JSValidator Wiki Page serves as guide on the working of the JSValidator plugin for Twitter Bootstrap 3. Developed by DeSean Ellis, Owner and Managing Director of [ELLISSOL Limited](https://www.ellissol.com). Please feel free to comment and contribute.  
   
 [Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator)
