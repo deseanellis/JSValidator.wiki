@@ -1,7 +1,55 @@
 ### [Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator) > [Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation) > [Configuration](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Configuration) > Implementation
   
 JSValidation methods required pre-defined options in order to execute. It is also recommended to place all methods to be executed in a main JavaScript function that can then be associated  with an onclick function either via pure JavaScript or JQuery. For this example we will use the onclick event handler in pure JavaScript and build one main function to hold our methods.
+## JSValidator Styles
+The JSValidator CSS stylesheet is required for the colouring of text and inputs after the validation process. Below is all the code required for the CSS stylesheet along with inline commenting on how JSValidator uses these styles. You can change the colours used in the stylesheet to suit your needs.  
+  
+```css
+.errorInput {
+        /* The border color of the HTML element input when the validation returns an error*/
+	border-color: #990000;
+}
 
+.successInput {
+        /* The border color of the HTML element input when the validation returns a success*/
+	border-color: #5CB85C;
+}
+
+.errorLabel {
+        /* The text color of input's label for aa error message */
+	color: #990000;
+}
+
+.successLabel {
+        /* The text color of input's label for a success message */
+	color: #5CB85C;
+}
+
+.inputWrapper {
+        /* The positioning attribute of the input element. DO NOT CHANGE */
+	position: relative;
+}
+
+.errorIcon {
+        /* The text color of the HTML span tag inner text created to display the input's error icon */
+	color: #990000;
+}
+
+.successIcon {
+        /* The text color of the HTML span tag inner text created to display the input's success icon */
+	color: #5CB85C;
+}
+
+.errorBlock {
+        /* The text color of the HTML span tag inner text created to display the input's error message */
+	color: #990000;
+}
+
+.successBlock {
+        /* The text color of the HTML span tag inner text created to display the input's success message */
+	color: #5CB85C;
+}
+```  
 ## JSValidator Options
 **Required**  
   
