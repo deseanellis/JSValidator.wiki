@@ -106,3 +106,9 @@ General validation is the most powerful validation method within the main valida
   
 In the example above we have defined a list of new properties to the options object we used in our earlier examples. These are explained below:  
   
+* Length - Defines the required length for the content of the input.
+..* [check] - (boolean) Whether or not to perform length validation.
+..* [min] - (integer) The minimum length for the content of the input.
+..* [max] - (integer) The maximum length for the content of the input.
+..* [errorMessage] - (string) The error message you would like returned if validation returns false.
+* Characters - Defines the character types that are allowed/required within the content of the input.
