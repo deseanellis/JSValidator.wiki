@@ -5,6 +5,7 @@ JSValidation methods required pre-defined options in order to execute. It is als
 ## JSValidator Options
 **Required**  
   
+    javascript
     <script>
     var options = {
       errorMessage: "Enter your [placeholder].",
