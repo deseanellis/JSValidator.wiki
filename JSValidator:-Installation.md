@@ -10,6 +10,14 @@ Since JSValidator is dependent on Bootstrap 3 you will have to include the libra
 
 The example below shows how your configuration should look for JSValidator to work. For simplicity you can just copy and paste the code below in the **[HEAD]** section of your HTML document.
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" />
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-    <script src="https://liveapps.ellissol.com/cdn/JSValidator.min.js"></script>
+```html
+<!-- JQuery needs to be included first -->
+<script src="https://code.jquery.com/jquery-1.12.2.min.js"></script>
+
+<!-- Then includes bootstrap css and js files -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" />
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+
+<!-- Finally include JSValidator JS Files -->
+<script src="https://liveapps.ellissol.com/cdn/JSValidator.min.js"></script>
+```
