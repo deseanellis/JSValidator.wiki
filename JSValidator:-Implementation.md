@@ -1,1 +1,1 @@
-### [Getting Started with JSValidator](#) > [Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation) > [Configuration](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Configuration) > Implementation
+### [Getting Started with JSValidator](https://github.com/deseanellis/JSValidator/wiki/Getting-Started-with-JSValidator) > [Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation) > [Configuration](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Configuration) > Implementation
