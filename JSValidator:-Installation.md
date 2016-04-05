@@ -1,4 +1,4 @@
-### Installation Guide
+### [Getting Started with JSValidator](#) > Installation Guide
 
 JSValidator is simple to install and use in your project. You can download the plugin from the JSValidator repository here on GitHub or use the direct link below:
 
