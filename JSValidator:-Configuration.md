@@ -29,14 +29,16 @@ _[data_type]_
 Error messages are displayed in a **[DIV]** with an ID of "frm-err". So create this DIV in a location where you want your error messages to be displayed. See code example below (the JS hideMsg function, closes the message when the user clicks on it).
 
 ```javascript
-    <script>
-    function hideMsg(id) {
-        $(id).attr("style", "display:none");
-    }
-    </script>
+<script>
+function hideMsg(id) {
+    $(id).attr("style", "display:none");
+}
+</script>
 ```
 
-`<div id="frm-err" style="text-align:center;" onclick="hideMsg(this)"></div>`  
+```html
+<div id="frm-err" style="text-align:center;" onclick="hideMsg(this)"></div>
+```  
 ***
 **Method Execution**
   
