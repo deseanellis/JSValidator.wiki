@@ -121,7 +121,7 @@ In the example above we have defined a list of new properties to the options obj
   *  **[symbolsDisallowed]** - _(boolean)_ Treat [symbolsList] values as the only symbols that are **NOT** allowed within the content of the input.  
   *  **[symbolsList]** - _(array: string)_ The list of symbols that are governed by the declared rules in [symbolsAllowed] or [symbolsDisallowed].  
   *  **[errorMessage]** - _(string)_ The error message you would like returned if validation returns false.  
-*Confirm - Match the content of input with the content of another input.
+* Confirm - Match the content of input with the content of another input.
   *  **[check]** - _(boolean)_ Whether or not to perform character type validation.  
   *  **[fieldId]** - _(string)_ The ID of the input field that is to be matched with the main field. IDs must begin with number sign (#).  
   *  **[errorMessage]** - _(string)_ The error message you would like returned if validation returns false.  
@@ -137,4 +137,43 @@ The following code defines how to execute a URL validation:
     </script>
 ```
 ***
-**Build Single Function to Handle Full Form Validation**
+**Build Single Function to Handle Full Form Validation**  
+  
+The perform full form validation, it is best to store all methods in a function that will return true or false depending on the results of each validation request. An example of the code to implement this can be found below:  
+  
+```javascript
+    <script>
+        function formValid(){
+            if (validate.required("#username", options, "Username") == 1) {return false;}
+            if (validate.required("#password", options, "Password") == 1) {return false;}
+            if (validate.general("#password", generalOptions, "Password") == 1) {return false;}
+            
+            return true; //If all validation requests succeeded
+        }
+    </script>
+```  
+  
+```html
+<form method="post" action="">
+    <div>
+        <label for="username">Username: </label>
+        <input id="username" type="text" />
+    </div>
+
+    <div>
+        <label for="password">Password: </label>
+        <input id="password" type="password" />
+    </div>
+
+    <div>
+        <button type="submit" onclick="formValid()">Login</button>
+    </div>
+</form>
+```  
+  
+On ASP.NET you can use the following for your submit button:  
+  
+```html
+    <asp:LinkButton ID="btnSubmit" runat="server" Text="Login" OnClientClick="if (!formValid()) return (false);" OnClick="btnSubmit_Click" />
+```  
+_(Replace btnSubmit_Click with your code-behind function.)_
