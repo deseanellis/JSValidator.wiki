@@ -2,6 +2,6 @@
 ***
 [Installation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Installation)  
 
-[Configuration](#)  
+[Configuration](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Configuration)  
 
-[Implementation](#)
+[Implementation](https://github.com/deseanellis/JSValidator/wiki/JSValidator:-Implementation)
