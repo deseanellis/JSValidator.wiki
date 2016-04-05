@@ -56,4 +56,20 @@ The following code defines how to execute a date validation:
 ***
 **URL**  
   
-For URL (Universal Resource Locators), commonly referred to as web links.
+For URL (Universal Resource Locators), commonly referred to as web links, the same options object used for [required] and [email] can be used. The following code defines how to execute a URL validation:
+  
+```javascript
+    <script>
+        validate.date("#startdate", dateOptions, "Start Date");
+    </script>
+```
+***
+**General**  
+  
+General validation is the most powerful validation method within the main validate object. General validation can valid input character sizes, character types and has the ability to validate content matches with other input elements. The options for general validation is quite lengthy. Please see below:
+
+```javascript
+    <script>
+        var generalOptions = {};
+    </script>
+```
